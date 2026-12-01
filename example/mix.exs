@@ -34,7 +34,7 @@ defmodule Nested.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:bandit, "~> 1.12.0"},
+      {:bandit, "~> 1.15.0"},
       {:ecto_nested_changeset, path: ".."},
       {:ecto_sql, "== 3.14.0"},
       {:esbuild, "0.10.0", runtime: Mix.env() == :dev},
