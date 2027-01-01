@@ -37,7 +37,7 @@ defmodule Nested.MixProject do
       {:bandit, "~> 1.12.0"},
       {:ecto_nested_changeset, path: ".."},
       {:ecto_sql, "== 3.14.0"},
-      {:esbuild, "0.10.0", runtime: Mix.env() == :dev},
+      {:esbuild, "== 0.10.1", runtime: Mix.env() == :dev},
       {:floki, "== 0.38.4", only: :test},
       {:heroicons, "0.5.7"},
       {:jason, "== 1.4.5"},
