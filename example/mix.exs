@@ -44,7 +44,7 @@ defmodule Nested.MixProject do
       {:lazy_html, ">= 0.1.0", only: :test},
       {:phoenix, "== 1.8.12"},
       {:phoenix_ecto, "4.7.0"},
-      {:phoenix_html, "4.3.0"},
+      {:phoenix_html, "== 4.4.0"},
       {:phoenix_live_reload, "1.7.0", only: :dev},
       {:phoenix_live_view, "== 1.2.10"},
       {:postgrex, "== 0.22.4"},
